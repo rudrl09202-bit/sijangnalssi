@@ -1,9 +1,9 @@
 {
  "v": 2,
- "updated": "2026-11-27",
+ "updated": "2026-12-05",
  "model": "gemini-3.6-flash",
  "method": "구글 뉴스 RSS 기사 + Gemini 정리(근거 기사 번호)",
- "articles": 82,
+ "articles": 95,
  "note": "사람이 PR 을 읽고 합친 목록만 앱에 나타남",
  "items": [
   {
@@ -13,19 +13,19 @@
    "kind": "war",
    "name": "러시아-우크라이나 전쟁",
    "since": "2022",
-   "summary": "러시아가 우크라이나의 주요 도시와 민간 시설에 공습을 이어가고 있습니다.",
+   "summary": "러시아가 우크라이나 전역 시설과 도시를 공습하고 우크라이나 측도 반격 교전을 이어가고 있습니다.",
    "sources": [
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTGlNOVlsbTJmZFFRZ2xsbGFaVzMzTElHdkh1ajUyQ2RXQVZaWTctbWNDOEs1YnJUNzFKeEVmNV9FWW5mZ01fNHVBY2JXcnc5em56RVlfT2R0eWt5alZIb011MWNQWEZJZ0oxWkEydUVjWkh0QllRQlpYUmFTS0JHeHhHS3ZFZWItZmlsUUw1eE93bWxMNXk1cVdVWU1EM25TSXNrVl9RVdIBrAFBVV95cUxPZ0o0UFhZaDdFcTBNMVFRajhabmRDZEpEa1ZtRDVzdjkzaEFKQ29DTXY3N3FCRnNybGlxVEZvaW1JWkVmYV9mNUtSV3JxaWxCZjMwOUUzN0xQc1E2NTd1U1dhSHZINzJCNWZmZFg1cm44SExHVTRsWEJKUEg1OWJhWFNUREswY08wSXQyNng3RTRJZ0dGTkpaX2h6OTJUcnFqbTAyTkQzZDQzblZU?oc=5",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNVcyZ0hkU0dhQUVmWGo3NWZqS1JRVDZPa2RWMG1VVnNjR2NvdDdwQk5mLV95ejlyVTg0dENtYURJeXFKRVI5UzcyV3hsR0xkUFk0UGFUUEtieU5QUkRtNGgtODdEQ0RjdGNUT0o1RFVoVV9BSGd2MFVYS0k3b0xSc2QyVGg2b2FvMHdURHlXREs5S255aktaVllpUzctbGI2bUhKYVo3RzFuT1dtNVFQdzZzVTZMV29uWWhCR3FNTmc2RzTSAcgBQVVfeXFMTS0xdnJIdDk3RzlVY3ZQczFJSzlSQ2VOdVk5WkVLUkwtWUpxNjNGc01pX1RkSHNFY3FjdWIyNnhPYWJ2ZVgzMmoyUFpxc0VSRGZ0RXp3azNxa1FRWXcwTWFGZHM5eEtMM3NOQU5VTTlTR2pUc1ZvNk5DclZhdk9EU2NReEpmczNMaWY0TUl2MXQyVWtjYm5abGVDUzllenNER0g5NE15YnFOTWhnOE55akhmNGdQN0pHU29TWXQwUnpfTlV0b0pRUWg?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xTWFaNElLcUdraGxMS2FscW5RS3pTd01iTzh1U2NSZ1FibV92S0kwa0x2anp0M29PLTBIYzJEcy1DMW9EeHRkakV0amYxaG9rNmdWOWRFU1ZmT040YjBBenZGSmJaSHpjTzl5VGNqSU8?oc=5"
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdVRkOU53X0RYS1BkSFZCQUtjZjlfT0VFTVZwWU00b0pxWUxFXy1JYnJXZXVHYmFjd19ZTHpQSFNRQi1LbGRNTWRHLUZaZ0hHa2VEdTdpalM1elNnVFk3aFlXcjljbHRselV6dlBZVk15bi1JY0NLOW1Hc29zaFVENUlhOXFRMFgzWjd2ZXdDaVY?oc=5",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkMHpzNHZnS05PYnhnakhsZzVqbVhBWllqRWhWRExRbkpaenVYWG9sUXEtMFdMU3AtTjl2WUQybXczYlZxN3RXZmlZbFJQTzdza0FRQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xSDNla2JBUnJya2pORDR1cHQ0OEZPUnpkaUZhQVo1TnoxR3JLQ2c4N2pqRkVTVWpkbHBnVkZlS05VeHlNYkhHMUNwbWJMZEtPQjh4cU50eGNsR0NuV3l1ZEJNQ3g3Zw?oc=5"
    ],
    "outlets": [
-    "Daily Sabah",
-    "Ukrinform",
-    "Boston Herald"
+    "국제앰네스티 한국지부",
+    "DongA Science",
+    "KBS 뉴스"
    ],
    "first": "2026-11-26",
-   "checked": "2026-11-27"
+   "checked": "2026-12-05"
   },
   {
    "id": "IL-PS",
@@ -34,19 +34,19 @@
    "kind": "war",
    "name": "이스라엘-가자지구 전쟁",
    "since": "2023",
-   "summary": "이스라엘이 가자지구의 병원, 민간인 거주지, 하마스 고위 간부 등을 대상으로 공습을 지속하고 있습니다.",
+   "summary": "이스라엘군이 가자지구 내 병원 및 표적을 대상으로 공습과 신규 군사작전을 개시했습니다.",
    "sources": [
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81NDRhN2ZQdWhxT19KbXJNYU9RdnB2VmtyaThlWEp3YjVjajhaOFJscFdOUlNtWEtsNHZlSklqMUpUUGFaM3ZDcHNiMnNyM3hyVXRSQXNlZ2U4d9IBX0FVX3lxTE4zMGQxQWdqWkxqYm1uZThDektsRWo4RUs0UFNmT2Z3STA1U3JBUlFyY0dWRXBfTDJVRU1QTHZ6Q1VLSkU5VUg0X0tUaDBwZTBKMER4cXpyeHpLajBKcWpn?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rczdKNkgwd3Rldkt3c3VoZDRHSFlSM2REbnFIRTYyOXE1TTRQUDY4SWIyNHlHaUFZZTRFOTI1WW9pMzZMVXA3QmFLZFJ3Qi1pUER6NE5sQWZDVjg?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UcUhiRTJQcEJtRndhZEVWQU45Ql9takFoTVA4MEctZW9oSHI3U2ZUbmdpV2pYTENVcjZqcEI2UlYtTHlWTm9Pbm9DVmsxRHB5RlpvZ3hTUHlRbzjSAWBBVV95cUxNOGtrYlhpTEJHOUFKRWRqcTEyalpwRks1V0cxLTl4eFh4SFJLZjhlblZ3OWQ0SHRFd3V5RGZab0tWYWI2YkZ0OThhZjJxaVNQTGh1c1lsR29xOGQyTnd6TzU?oc=5"
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE00VG5IekZSR1RqdnNVejI4b2VvQTNHRU4wUGlTQl9zUE9TQ0lwZ25POHBDZGUxTHEtOFhmc0hQQ2VNMEd4V29XU01PNTZSU29JNFFDUkRpNzI0VklreEFmVzVoTHBpeGxwSTIydnpOTGR2bi0t0gF0QVVfeXFMTWs2cmdvbzNNbm9oWjhyR3ZteWo0RHNWNVBsSDl4SV9CU1AtcUxJcFVrLTZySXVaY3M0S3NQSXVnZ3FfcEhRWFpSMUFOaE9KczJvc0FLT0wyb3dXNGxCaE5kUWFfVXBleS1YUnhwVGU0Uy1lOXg?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wX3c0cmVmaHI0cDgtdjJraFR4UkNQOWFUbTNHU2N2ZHJGQ0FmcUIxRjJpVVdsQjlGcElRMXZPaVRjTUpDOTNqNnNQQ3MxWU91dHktRl84MUJ5UdIBX0FVX3lxTE5jSXVjRUZZVHMydDdRVW9aenQ1dk5lNHQ5T2RiN2M2NlNJc2RMZUc0TmFHWkhubXpJcGJrOE1hQVhLSlE3dks2N0xUbkhUQU02UFFFSThEMU8ySURPMml3?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QQV9iOVJuNUF0R0FnVHJwTUxSSnAwUjR2U2d6QVVQTDd0OGRXdGxEX3FONnM3R1RmODJRd1VkZE50eDBOUEM4c1JlYVBMcnhOOVpMcjlLbnJISlRISDdJbm9IUDRzalk?oc=5"
    ],
    "outlets": [
+    "MBC 뉴스",
     "경향신문",
-    "KBS 뉴스",
-    "연합뉴스"
+    "연합뉴스TV"
    ],
    "first": "2026-11-26",
-   "checked": "2026-11-27"
+   "checked": "2026-12-05"
   },
   {
    "id": "SD",
@@ -55,19 +55,17 @@
    "kind": "civil",
    "name": "수단 내전",
    "since": "2023",
-   "summary": "수단 내전에서 드론 공습이 지속되며 민간인 사망자가 잇따르고 있습니다.",
+   "summary": "수단 내전 과정에서 드론 공격 등으로 대규모 민간인 사망자가 지속적으로 발생하고 있습니다.",
    "sources": [
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TTWF2U2FKOW02UER0UDY2QW1tdElHZmQ1SUFVVEx0eGRjRWJzcHNrVjl0a1hUQ1hEcm41NWlueWIyTlZCYUlKdFJ2T19xN1JRT2kyRzFXSTdBa00?oc=5",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41VTFGdnFkQ3BLRUl5bmxZd3A5SXp1WUhfTWUwTEc2Rzk0OU00akQ1YlFzdDg5RDEzU0dHQ3k0MVR2XzI2V2duejc4UUFMR1ctZ0VuNk1mWDU3eTk2MFZSN0tR?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zZ04xcF90X09wbGNJcmotbWV6Y3FFVlRGS0Q5VDRwWElLQzE3SV80SnVfUXNNTl92MnFiNDE4aXZYUkNpeElyOVpSd0V1MTFyNDRPRGh6WUJEbHfSAWBBVV95cUxQX2JXZkxxMFh1OWpMSzNYNjg1bmc5bG40R01YcEdya3V5ZHl1NmZmY3JBeUNHRlZNLUNFaFVaRWppRlJTeHlRUjVVS1ZMX05nSm03cFo2a1hNUWpDcHJLWGY?oc=5"
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd3NTc2VEMXd6emRncWFfamlvMWo5OG5aR2hNYzRHdVN2MzlLNWVPRDR3b3VtX29qMnhxeE9MU1JkRVJJY2lmOF9uU0NkYkpVRHh4NTl0cjBFNGVzNUl4VVdEVGVwUzNseHIyeWJqcmVveHVLbEx5YXlwZmFuOFJfVFZWbUtoZ2Zr?oc=5",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41VTFGdnFkQ3BLRUl5bmxZd3A5SXp1WUhfTWUwTEc2Rzk0OU00akQ1YlFzdDg5RDEzU0dHQ3k0MVR2XzI2V2duejc4UUFMR1ctZ0VuNk1mWDU3eTk2MFZSN0tR?oc=5"
    ],
    "outlets": [
-    "KBS 뉴스",
-    "뉴스1",
-    "연합뉴스"
+    "글로벌이코노믹",
+    "뉴스1"
    ],
    "first": "2026-11-26",
-   "checked": "2026-11-27"
+   "checked": "2026-12-05"
   },
   {
    "id": "SA-YE",
@@ -76,19 +74,19 @@
    "kind": "war",
    "name": "예멘 후티-사우디아라비아 분쟁",
    "since": "2015",
-   "summary": "예멘 후티 반군의 사우디 정유시설 및 건물 피격과 사우디 연합군의 반격 공습으로 양측 충돌이 격화하고 있습니다.",
+   "summary": "예멘 후티 반군과 사우디아라비아 간의 미사일·드론 공습과 맞불 교전이 격화되고 있습니다.",
    "sources": [
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1My1KZVluMGxRb2VFQnVTdjVGci1hV1dvbTV1ZmN2VXhzSnJfTHhFMTE3aWVTUDhfU0hxd2NUTS1jaHhYcmN4UlJ6V2FjNkI2ZFZZNEF1aWlWR3J2VHVEdmhWYlJYTThsSlVlYXdGM2d1LTFy0gF0QVVfeXFMT0ZlSFBUbTE3SlRSMXFGcDJxOFpWVE5na3JsbVl5WDdDU20wWkMya1JKaHV5Tm5RX3c0MEhzZzZIVDRuTlNMWFpMMzBrZGFpb0w4S05OQlkyaWdyLVd0Vi1QeWt5X2VzdUpTbGRHVUU5aXp1YkM?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95QW1WeVBKRHZrdFhuU2J1MmFmcjcyZHNQd0otbV9ldDZHMDZ3ZDRUeUtyTlV0MW9CQ0gtaE5venFkWUhwRi1KVHBfOXpQblEzZ0lIQTFQajdDaGfSAWBBVV95cUxQODFDekRhRVlhZGhKa3ZYOFRuRVk3cENFX3FhOVpjYVZ0aFdxS2JuV09xT0tMZW9Ubi1SU1NCNUlYTTRwdV9zdFphOEV0YkV4TmQ2QXdoLXEtUW9TcEt4VDE?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ENnFVUk02UjA3R2czRWkxVThxVElpVklwZnBzZXBqU1BKdkxpdHJzVEZGc1VNN2ZuZmVHMEpjSGJwajM4THp4eVZvZ3FMeERNM3Z3ZDJMdWRXUXhUVVFIc2RZcDd6Qzl0TVRVVG5JTUZLbEHSAXNBVV95cUxNRDZxVVJNNlIwN0dnM0VpMVU4cVRJaVZJcGZwc2VwalNQSnZMaXRyc1RGRnNVTTdmbmZlRzBKY0hicGozOEx6eHlWb2dxTHhETTN2d2QyTHVkV1F4VFVRSHNkWXA3ekM5dE1UVVRuSU1GS2xB?oc=5"
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wSjRLV2xMMkhrMVJKMVlFQi1yZmZxVnpfVVltQVNxay0tM0l0Y0E5ckI5cmJmVVhFU3lUd0xHaW14UWE0QThUZHpaQmwzVWoySWV4Uk5R?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRZ05fOV8zT21iR05IaTEwUWpZZ2g2MnBESGtVdk04LXRfVUFzcUJ5ZTZyV2pCUVl4STlKMmFSZzBraWhvUEdWNVJHWmFwcEdf0gFTQVVfeXFMT0MwOE5GUUdDekY0M21KMFNKUkN5Zjl5MF9vMnpCek51bFNyZ2NPWnEwSEEtNlg1REQ5eF80M3ZkVUJWV3BJMUg4TlozRTRtQzdjNk0?oc=5"
    ],
    "outlets": [
-    "MBC 뉴스",
     "연합뉴스",
-    "여성신문"
+    "중앙일보",
+    "VOA 한국어 홈페이지"
    ],
    "first": "2026-11-26",
-   "checked": "2026-11-27"
+   "checked": "2026-12-05"
   },
   {
    "id": "ET",
@@ -97,15 +95,15 @@
    "kind": "civil",
    "name": "에티오피아 내전",
    "since": "2020",
-   "summary": "에티오피아군이 티그라이 지역에 포격을 가하는 등 무력 충돌이 이어지고 있습니다.",
+   "summary": "에티오피아 군 연합 세력이 에리트레아 국경 인근에서 공습을 감행했습니다.",
    "sources": [
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRUZuNTROT1Y1Q0pTWEtuSWQ5V0tPV2o4X1VlUkhnQkRJaWF3bWtRUTloNW5tQ2xLbV9kMUxWYTUycGhkekFLWGtCXzQ0dVN3TS0yZmItbEM0X3loQUdXeFhwM2p1MXZDck5TT2pJdmNOYVFmZEtaNjdIeGZuZHk0Wk1xOTFfaklzS3JaZ1FtelVLaG5CX0xVWDFpUjNqZXdqdndMcDJ2ZnVaSXhmczhWT25ZRFZNQdIBuwFBVV95cUxPRnMyTmt0UFVNXzNISzFrbXFYWU1KcXU2Z2JiSk00QXFPbmN5bzJrNmpBeE81dmxzTXI5RjlINjFFbHQ1dWhFbnVIenRvQ2ROSlBSWEZCM0NHSy13RUJ1YzhDOHNTT1o4c18tWlRHcWlGUG0wdU8xeFc1Qmk3NUI1dDB5cXh5cUNYRW9MWE5wNXJ1WmZlenB1ajhfQ3JYaktBWDJMTV95YzF3SE1KS004VEExeDNsS2o2Z0U4?oc=5"
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYmhQQ3ZRVEVmTUhlVk4zSzNVUGp6VWt2aUxPbXYxNkFRczE4aGppV2JlUGczaUVfZDBkY2U4UkNKaDdjLUlvdE00Y1kyX1VTTmhXaEI1SUlzWGVoSENHdXF0M1BEZFdZbG1lRDYySDZZS0ZSblJBWXdzZ1BQSklnREhzaHpVUndEUFNsV1prUGo3cXU3QzV3NEJ1TjFvb1ZGcl9FZnZQVW04UXpING5WZHF1OEw0RUsyRUE?oc=5"
    ],
    "outlets": [
-    "ABC News - Breaking News, Latest News an"
+    "Anadolu Ajansı"
    ],
    "first": "2026-11-26",
-   "checked": "2026-11-27"
+   "checked": "2026-12-05"
   },
   {
    "id": "BH-IR",
@@ -114,19 +112,19 @@
    "kind": "war",
    "name": "이란-바레인 무력 충돌",
    "since": "2026",
-   "summary": "이란이 바레인 내 미군 시설 및 민간 시설을 공습하여 부상자가 발생했습니다.",
+   "summary": "이란이 바레인 내 미군 기지와 레이더 시설을 드론 등으로 공습했습니다.",
    "sources": [
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wSjRLV2xMMkhrMVJKMVlFQi1yZmZxVnpfVVltQVNxay0tM0l0Y0E5ckI5cmJmVVhFU3lUd0xHaW14UWE0QThUZHpaQmwzVWoySWV4Uk5R?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jWm1lSHZoZmltTGpSNGFKenhjRXpQaTBoTXpXbDVyNEVaeWpIaTBRZzJwTTZGbVB1eWZfM1lxZEFkaEdfZl9SWHJvbkhDT1pfWEZpOUpfQUgxU1HSAWBBVV95cUxPRV90aXEzaDlQd3EyRjdUSE5HVkZ0eHpRSUV2VmY4VmxtS0NfSDVmS0RTYkFkenNmeWUtMV85czBydUhKSk9GZGYxcmRqdS1DakRmZlI1Y0dSZm1URjM5UUI?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPNFMzTHB0MlFmako1YWFhTGRhNkhvY0FVTmNsbFNJSU0zY2RfMDNjSmIzXy1iZEdmUVJmRmJJZUwtWDJFZm1aRW45aTJicmcxMTFYOG51LWM1bFJiTWc?oc=5"
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fYmVCMkdSNVR1S29NVmRLeGlZNF9VV1N6Nks5b1BBNjJkYlJmRURrVkRCaVgyOUoyMTdXRTNqNXNhbHZKdmV1emlIZVNMUWxyX2F0RnZQbElhc2sxZEZpR1cxVjVpeFoyWkx0U0x1dlNHOFVy0gF0QVVfeXFMUE15VGhBMkFXMTUxTmFBOXF4ZXNua2IzVlk0SnZaTUUxMUg2ZjFIelJGMkFkVjlBY24yb1dRb05FNk1RZkczQlp1RzVIYXpGLXVGY3ZJaXdqWVludGxjMHVNNjE4aFNpdDlOV1N6bXJITjhkUzA?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LdExTT2txblY2bzhxY3YyZ3JqcWN3VXh5M1g3ajFDZjVSOU1Ia2lXeE9TX1ctaGVYMkxjOVVsZ1NJdUlZd1J3bjhydXRtRzNMRDdzaWhn?oc=5"
    ],
    "outlets": [
     "중앙일보",
-    "연합뉴스",
-    "YTN"
+    "MBC 뉴스",
+    "뉴스21 통신"
    ],
    "first": "2026-11-27",
-   "checked": "2026-11-27"
+   "checked": "2026-12-05"
   },
   {
    "id": "YE",
@@ -135,17 +133,19 @@
    "kind": "civil",
    "name": "예멘 내전",
    "since": "2014",
-   "summary": "예멘 정부군과 후티 반군이 타이즈 공항 등에 대규모 공습을 실시하는 등 상호 교전을 벌이고 있습니다.",
+   "summary": "예멘 내전 현장에서 세력 간 무력 충돌로 다수의 민간인 사상자가 발생하며 충돌이 격화되고 있습니다.",
    "sources": [
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvUEZhTGRHUVRuTFFkSFNtcjhkLTNHckcwS1BPRWVjR1BNWG1reDktdHhuakpOeWZFOUpFT1R1ZjVDOXJsTXhyejNUZnVpTWlVbDd6aUY2cENDM1nSAWBBVV95cUxQYWFIX3hiYjczSUFuZ3RuaUZvV3p1TlZMeXJ2d3Y4RWt5b3FyOGM3M01IRzA1UlhKMjZMelBRZTltRjJpN3FYSUFtc3NoQmU2R1E5SXFLMGFlSW05V2U5M2o?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Ob3MtRVQyMFg1cnVKTGVlejU5WjdhbmFrUzE2MHc5bGUxRnJxWDA2czk4LVJrOVlGdU9xbG5kSlN0MTY0UTlXUmQtSjBMeUI3MUJtX0FoQVJQRTRBeTlQctIBeEFVX3lxTE9rX3c2X0pzZ2k2OVp3LUl3TFNUOF8wQUtqZ2k4aVZDNFJYLTRoTC03TlpuTXVvQmR0MDVRd0lsdHlaRzZUTEhmNEd2N2dtaUM2UEkwS2JJOV9PTnhIOUNVT2hPYnZnaEhDUVhZeWh2XzBrbTg4Ml95LQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95QW1WeVBKRHZrdFhuU2J1MmFmcjcyZHNQd0otbV9ldDZHMDZ3ZDRUeUtyTlV0MW9CQ0gtaE5venFkWUhwRi1KVHBfOXpQblEzZ0lIQTFQajdDaGfSAWBBVV95cUxQODFDekRhRVlhZGhKa3ZYOFRuRVk3cENFX3FhOVpjYVZ0aFdxS2JuV09xT0tMZW9Ubi1SU1NCNUlYTTRwdV9zdFphOEV0YkV4TmQ2QXdoLXEtUW9TcEt4VDE?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EZ1pFRFl4RWhTN0VyYTgzTjhpLWl1MklyMFEzR2pNUFhsZm9KZkdyNjFtcVhyV1FjNWZLNHE3cVpValNYWkpjbXRlM3B4dE9OUnM0SEJfZm81X3dxNlhrNW5lbXpoR3M?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCczhoWHRyZm1UTnpNU2M2ZDhYeGI4S0NyaXpMUnRibWI5QTlYT2pHNXAyMDlkYXg0NmwyWVE0em1FR3NWbkUzUkIwdGVVek5rRzJWbTRaTzN2d9IBX0FVX3lxTFB3WEdaLXozNE93RlhwdnZUTWQyRGRTZmx0ZlVUUE5DbzEyODFsd2R4T2w5ZDc0VXEyQ3N2Z2FxaU5abzBUOHBFelJfTTJBYmVrR0tJRTJXS3VXdGN6UXdB?oc=5"
    ],
    "outlets": [
     "연합뉴스",
-    "뉴시스"
+    "연합뉴스TV",
+    "경향신문"
    ],
    "first": "2026-11-27",
-   "checked": "2026-11-27"
+   "checked": "2026-12-05"
   },
   {
    "id": "IL-LB",
@@ -154,13 +154,19 @@
    "kind": "war",
    "name": "이스라엘-레바논 분쟁",
    "since": "2023",
-   "summary": "이스라엘군과 레바논 헤즈볼라 무장세력 간 레바논 남부 및 국경 지대에서 공습과 포격전이 지속 전개되고 있습니다.",
+   "summary": "이스라엘군이 레바논 남부 지역을 상대로 대규모 공습과 포격을 감행하고 영토를 점령했습니다.",
    "sources": [
-    "https://en.mehrnews.com/news/249707/Blasts-rock-southern-Lebanon-as-Israel-s-occupation-continues",
-    "https://news.un.org/en/story/2026/11/1157982"
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXS1VsR0d0N3ZDS3JzbDZKYUUzLUVQRHI2S0tLaEpYX0VQb1AtWmRvNF9jX212N08wUDEzdVFyWE5pMllCVTNRaFhkRGdCSlV3Z3Q4Uy11WjY2RFV3aHBaRFRlazdGZkRTUkx2RkJ1ZzFuVDDSAWZBVV95cUxNQWlrbjlRcUxpTXFMN2dLeGpaN25ET1JZQ3FoSWZvLVlwc2pLNURRWVlyOHBLbHVUQktkV3dDb296WGJkdk11NlZDLXFyQndZSkFwSnF1SVNEaDJocEUyQklwa25TM0E?oc=5",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JLWlOblI2Sk1OOXhuOF9qNi1VbENGbzNvU2tvSXRjc3pYNHJZdWlLa0dHaVZZX3d5QnIwWFB3VkpuSUFFTzJkUXN4YzBUa1MzV3ZBR2E4R2dIWWg4Wm9KSzJ3?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMnBzeFdTZk1xTTNpLWt1cnhyaVJQbTNmNjRycFo5blRMS0ZPM3MxY0dmdHFGeXQzbHdCYjJjLS1UQWcxVnlxVUtBeXA1NUJtRHFLaVZCR1ZUVzRLR0RYNlZhbF9UcGdwdk44QWxsZlE0UzdBN1VmLUR3ZWpQaG9NdEllSnJILU5KNFFpVmtIbDdfX1RIT3NEN1BSTXpUN3pxS1AwWlNn?oc=5"
+   ],
+   "outlets": [
+    "동아일보",
+    "뉴스1",
+    "ANHA"
    ],
    "first": "2026-11-26",
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   {
    "id": "CD",
@@ -169,13 +175,72 @@
    "kind": "civil",
    "name": "콩고민주공화국 동부 내전",
    "since": "2022",
-   "summary": "M23 및 FRN 반군과 콩고정부군 간의 무인기 공격, 지상 교전, 군용기 격추 사건 등 무장 충돌이 전파되고 있습니다.",
+   "summary": "콩고민주공화국 동부에서 반군이 주요 도시를 점령하는 등 교전이 지속되고 있습니다.",
    "sources": [
-    "https://www.aljazeera.com/news/2026/11/18/dr-congos-rival-peace-efforts-fail-to-halt-violence-in-the-east",
-    "https://mg.co.za/news/2026-11-26-capture-of-sa-pilot-raises-concern-over-role-of-foreigners-in-drc-conflict/"
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT0c1QXZYRC1DeTlJUUNDTVFPdHdmUThzODhxUHB3WEgxX0hqcVhoYjZ2aEJGSnhVcEg2OV9JUUMxeHBnbUI3d1N2SkY4ZjFrVzg2c09waHdJdkw1d1EyMG5EMUJhRUxkYzA0a2M1WmlnR1BlMjBlWk43Y1laMXR6eWFoMTBaUUctaGxWZlJTeEl0OU8yZm1rVXEzaTdkNzg?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Rb2dtbmVRVFcxNlVjRWRKM0kyVm1xa25JZmJRYWNDN3RFOVhRbjNUTThVdkZyWFNhMGhURnk4ZHRCLW14QU1OVmN5bExibkdnWTdZQjM4dU1hZDJVckxUbzVGTnlNUnVvcFHSAWxBVV95cUxOMnc2V0tDMFRFUUZ4ZkI2TVRCTXIwMzV0d3pJOWgzelZTMzJfSExUeG9zWVFtQzBoZEJiOFhkeG8xVXFFeW41WXcyOWh2bk1NRXVMV21fVmFPcHBSa3NlclVTSm9uQk1LcUFvWnE?oc=5"
+   ],
+   "outlets": [
+    "Mezha.net",
+    "VOA 한국어 홈페이지"
    ],
    "first": "2026-11-26",
-   "checked": "2026-11-27"
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "MM",
+   "a": "MM",
+   "b": null,
+   "kind": "civil",
+   "name": "미얀마 내전",
+   "since": "",
+   "summary": "미얀마 군부의 공습으로 결혼식장과 시장 등에서 대규모 민간인 사망자가 발생하고 있습니다.",
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa2djNTYtMXRmUUthbEw3cVBudF9ldTVzVDAwOVE0MDZpRHpfMkRQNWtjTGpVNkg1S0NLZTkybmp4Wk5HY1RsempKSnJMRFhyN2FzQzU3bi1WR2gxX3dFdXMxWk45a19FaHczRVJGUzRlaVItRFRhUnBaTUlVUm14MmlBclM2U3ZjdTJhUWdieDBCaTN3dGYyXzdaTWZRUzJYVk1GeTNsYzTSAa4BQVVfeXFMT0VSZFhtQm0zYmdkQmJJdFBuc0cyQTNwRHJYaGt4VFlvM2FYbXp4WUl2RE1qUHRCZ1VfRllMbFQzZDNmaGlrRnY2ZWxyWU44ZndtTFhSb0tncVoxOVFOUnhuYzBOUGlMM210enZEazNDOFEtQ3BsaTl6eWdoM1ZYcEhTcTY5RXlYY0FHQnZ1RUZiN0w0NGJ2THg0blVraWVXenVYaldHcU1wTTB6MDd3?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSm5XMWNOVFRGUzduaGhnMFVoaGpMaTF1M3VGZVpXd0JIWVhoRHlUaUZ2XzZiNmtFcWY0M0ZqXzlmQUhuTWhHaXdyaXpJSWNqRGtRWmdIbTZMYlNTTUpETV84Y0R1QTF6RTdlVTVoRmh2cTJBeTdsZ1VhclV4dVR2UnYxSjZoTG82aVAyZm5IZHc1REQ4NWpNajdR?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aNWlfZjRsckw2UkEwcG41RUYxaUxKMjdseEhqTmFoMzdIU3pJb2JCT2x5QWJPTmx3ck0zUUhRRkFNTEJOWVVQbXZaQ01fTlYyWVQ5Ri1n?oc=5"
+   ],
+   "outlets": [
+    "Al Jazeera",
+    "NBC News",
+    "Ynetnews"
+   ],
+   "first": "2026-12-05",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "NG",
+   "a": "NG",
+   "b": null,
+   "kind": "civil",
+   "name": "나이지리아 분쟁",
+   "since": "",
+   "summary": "나이지리아 군의 공습으로 모임 장소에서 사망자가 발생했습니다.",
+   "sources": [
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQTl2eDN3ZUVQWUNMRWFfRXJsQjhNb1ZOQXEta2hTR01CR3d0a294X244NVZtZ1A1OEYtQm1EaFk1VmtGVk1hclpHM1dSNWpnWG1vWkUxVWVDT2Qta0dLMWEwSXU1eU9LTzVLRmc1cWxXLWROY29KbWVNbFp6NjM1V0VZZUR2Rm9sYzFyNVplRFQ0SFFDS2NXb1JGOExfbVpZcUcyd2dOOWpvT3pGc3VzV1dOaUJuM0laS2YyaUxYcTkxNnJY0gHEAUFVX3lxTFBBOXZ4M3dlRVBZQ0xFYV9FcmxCOE1vVk5BcS1raFNHTUJHd3Rrb3hfbjg1Vm1nUDU4Ri1CbURoWTVWa0ZWTWFyWkczV1I1amdYbW9aRTFVZUNPZC1rR0sxYTBJdTV5T0tPNUtGZzVxbFctZE5jb0ptZU1sWno2MzVXRVllRHZGb2xjMXI1WmVEVDRIUUNLY1dvUkY4TF9tWllxRzJ3Z045am9PekZzdXNXV05pQm4zSVpLZjJpTFhxOTE2clg?oc=5"
+   ],
+   "outlets": [
+    "US Muslims"
+   ],
+   "first": "2026-12-05",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "IL-SY",
+   "a": "IL",
+   "b": "SY",
+   "kind": "border",
+   "name": "이스라엘-시리아 국경 충돌",
+   "since": "",
+   "summary": "완충지대 충돌 후 이스라엘이 시리아 국경 인근 지역에 포격을 감행했습니다.",
+   "sources": [
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU3NMV2JqdWlIaUQ3azlQR1RSYzloTnA1NklYMEx4TWloQXRPbk5xbWJZQ2VtREs0NWJaU2diWmxGNVJfYXdIdU84eFZ6V2tYdWlYck5FUEhwSXpTSFNyMjZLREFHeng1QURQM1pDV19ETzFqekdza0s2SkU5ZXYyNlpzWHdLMVlrS0NXc3VuMEV2c0I3WjhmNTFOY0ZYYjNBYXJHanRvb0JHenR0ZXY3OS1raGd4dFM2MEZEVVBHcw?oc=5"
+   ],
+   "outlets": [
+    "The Times of Israel"
+   ],
+   "first": "2026-12-05",
+   "checked": "2026-12-05"
   }
  ]
 }
