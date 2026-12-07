@@ -64,9 +64,13 @@ const dec = (x) => { const s = String(x); return s.includes('e-') ? Number(s.spl
 const floorTo = (v, st) => Number((Math.floor(v / st + 1e-9) * st).toFixed(dec(st)));
 const roundTo = (v, st) => Number((Math.round(v / st) * st).toFixed(dec(st)));
 
-// [id, 이름, bot-data 파일, 포지션 꺼내기, 결과가 이 시간보다 오래되면 '못 읽음'으로 보고 건드리지 않음]
+// [id, 이름, bot-data 파일, 포지션 꺼내기, 결과가 이 시간보다 오래되면 '못 읽음'으로 보고 건드리지 않음, 늦은 진입 처리]
+//  늦은 진입 처리 'risk' (4시간봉 봇): 봇 진입가보다 가격이 이미 움직였어도 따라 들어가되,
+//   손절까지 잃는 돈이 봇과 같도록 수량을 줄임 (수량 × 봇 위험폭/지금 위험폭). 25% 밑으로 줄어야 하면 건너뜀.
+//   (2026-12-07: 급락 때 류신영·민경기 봇 진입이 30bp 기준에 모두 걸려 데모 기록이 0건 → 데모가 4시간봉 봇을 검증 못 하던 문제. 봇 매매 규칙은 그대로)
+//  없으면(단타): 봇 진입가보다 LATE_BP 넘게 유리하게 움직였으면 건너뜀 (예전 그대로)
 export const BOTS = [
-  ['mk3', '민경기 봇', 'mk3-live.json', (D) => D.live, 6], ['rs', '류신영 봇', 'rs-live.json', (D) => D.live, 6],
+  ['mk3', '민경기 봇', 'mk3-live.json', (D) => D.live, 6, 'risk'], ['rs', '류신영 봇', 'rs-live.json', (D) => D.live, 6, 'risk'],
   ['sc1', '단타 조심형', 'scalp-live.json', (D) => D.live, 1], ['sc3', '단타 AI 다수결', 'scalp-live.json', (D) => D.major, 1], ['sc2', '단타 적극형', 'scalp-live.json', (D) => D.bold, 1]];
 // 동시에 두 번 돌지 않게 잠금 (매시 5분 sync 와 20·35·50분 확인이 겹칠 때). 10분 넘은 잠금은 죽은 것으로 보고 무시
 const LOCK = join(HERE, '.cache', 'exec.lock');
@@ -96,7 +100,7 @@ async function runOnce({ env = {}, fetchImpl = fetch, log = console.log, now = D
   const botName = Object.fromEntries(BOTS.map(([id, nm]) => [id, nm]));
   // 봇별 '다리(leg)': 같은 코인·같은 방향이면 여러 봇 몫을 한 포지션에 합침. 손절·목표가는 봇마다 자기 수량만큼 따로(reduceOnly)
   const want = {}; // key = bot|SYM
-  BOTS.forEach(([id]) => { const D = TG[id]; if (!D || !D.live) return; (D.live.positions || []).forEach((p) => { const sym = p.sym + 'USDT'; want[id + '|' + sym] = { key: id + '|' + sym, bot: id, sym, side: p.side, lev: p.lev * share, stop: p.stop, tp: p.tp || null, entry: p.entry, since: id + '|' + p.since }; }); });
+  BOTS.forEach(([id, , , , , lateMode]) => { const D = TG[id]; if (!D || !D.live) return; (D.live.positions || []).forEach((p) => { const sym = p.sym + 'USDT'; want[id + '|' + sym] = { key: id + '|' + sym, bot: id, lateMode: lateMode || null, sym, side: p.side, lev: p.lev * share, stop: p.stop, tp: p.tp || null, entry: p.entry, since: id + '|' + p.since }; }); });
   const unknown = new Set(BOTS.filter(([id]) => !TG[id] || !TG[id].live).map(([id]) => id));
   const isMeta = (k) => /^(skip|stale|hold|condqty|guard)\|/.test(k);
   Object.keys(st.map).forEach((k) => { if (((k.startsWith('skip|') || k.startsWith('guard|')) && now - st.map[k].at > 30 * 864e5) || (k.startsWith('hold|') && now - (st.map[k].at || 0) > 864e5)) delete st.map[k]; });
@@ -186,9 +190,14 @@ async function runOnce({ env = {}, fetchImpl = fetch, log = console.log, now = D
         try { await B.call('POST', '/fapi/v1/marginType', { symbol: W.sym, marginType: 'ISOLATED' }); } catch (e) { /* 이미 격리 */ }
         await B.call('POST', '/fapi/v1/leverage', { symbol: W.sym, leverage: 5 });
         const mk = Number((await B.call('GET', '/fapi/v1/premiumIndex', { symbol: W.sym }, false)).markPrice), g = W.side === 'long' ? 1 : -1, ahead = W.entry ? g * (mk / W.entry - 1) * 1e4 : 0;
-        const late = g * (mk - W.stop) <= 0 ? '이미 봇 손절선을 지남' : W.tp && g * (W.tp - mk) <= 0 ? '이미 봇 목표가를 지남' : ahead > LATE_BP ? '봇 진입가보다 ' + ahead.toFixed(0) + 'bp 유리하게 움직임(기준 ' + LATE_BP + 'bp)' : null;
+        // 'risk' 봇: 손절까지 잃는 돈이 봇과 같게 수량 비율(scale)을 줄임. 봇 위험폭 = |봇 진입가 − 손절|, 지금 위험폭 = |지금 가격 − 손절|
+        const riskMode = W.lateMode === 'risk' && W.entry && W.stop, scale = riskMode ? Math.min(1, Math.abs(W.entry - W.stop) / Math.abs(mk - W.stop)) : 1;
+        const late = g * (mk - W.stop) <= 0 ? '이미 봇 손절선을 지남' : W.tp && g * (W.tp - mk) <= 0 ? '이미 봇 목표가를 지남'
+          : riskMode ? (scale < 0.25 ? '봇 진입가보다 ' + ahead.toFixed(0) + 'bp 움직여 수량을 ' + Math.round(scale * 100) + '%로 줄여야 함(기준 25%)' : null)
+          : ahead > LATE_BP ? '봇 진입가보다 ' + ahead.toFixed(0) + 'bp 유리하게 움직임(기준 ' + LATE_BP + 'bp)' : null;
         if (late) { st.legs[W.key] = { bot: W.bot, sym: W.sym, side: W.side, since: W.since, qty: 0, late: true }; note(botName[W.bot] + ' · ' + W.sym + ' 늦어서 따라가지 않음: ' + late); continue; }
-        const qty = floorTo(W.lev * eq / mk, R.step);
+        const lateIn = riskMode && ahead > LATE_BP; // 늦게 따라 들어감 → 체결 차이 평균에서는 뺌
+        const qty = floorTo(W.lev * eq / mk * scale, R.step);
         if (st.map['condqty|warn'] && Object.values(st.legs).some((x) => x.sym === W.sym && x.qty > 0 && !x.stopped)) { const k = 'skip|' + W.since; if (!st.map[k]) { st.map[k] = { at: now }; note(W.sym + ' ' + botName[W.bot] + ': 이 거래소는 봇별 손절을 못 걸어 같은 코인에 두 번째 봇은 건너뜀'); } continue; }
         if (qty < R.minQty || qty * mk < R.minNotional) { const k = 'skip|' + W.since; if (!st.map[k]) { st.map[k] = { at: now }; note(W.sym + ' ' + botName[W.bot] + ' 진입 건너뜀: 데모 잔고 대비 너무 작음 (' + r6(qty * mk) + ' USDT)'); } continue; }
         if (guardHit(W, qty * mk)) continue;
@@ -198,14 +207,14 @@ async function runOnce({ env = {}, fetchImpl = fetch, log = console.log, now = D
         delete st.map['hold|' + W.since];
         const thin = bk && (W.side === 'long' ? bk.askUsd : bk.bidUsd) < qty * mk * 0.5;
         const o = await market(W.sym, W.side === 'long' ? 'BUY' : 'SELL', qty, false), px = Number(o.avgPrice) || mk, slip = W.entry ? g * (px / W.entry - 1) * 1e4 : null;
-        st.fills.push({ t: new Date(now).toISOString(), sym: W.sym, bot: W.bot, kind: 'open', side: W.side, qty, price: px, botEntry: W.entry, slipBps: slip == null ? null : Math.round(slip * 10) / 10, spreadBp: bk && bk.bp != null ? Math.round(bk.bp * 10) / 10 : null, thin: thin || undefined });
+        st.fills.push({ t: new Date(now).toISOString(), sym: W.sym, bot: W.bot, kind: 'open', side: W.side, qty, price: px, botEntry: W.entry, slipBps: slip == null ? null : Math.round(slip * 10) / 10, spreadBp: bk && bk.bp != null ? Math.round(bk.bp * 10) / 10 : null, thin: thin || undefined, late: lateIn || undefined, scale: scale < 1 ? Math.round(scale * 100) / 100 : undefined });
         L = st.legs[W.key] = { bot: W.bot, sym: W.sym, side: W.side, since: W.since, qty, entry: px, stop: null, stopId: null, tp: null, tpId: null };
         if (cur[W.sym]) cur[W.sym].amt += g * qty; else cur[W.sym] = { amt: g * qty, entry: px, mark: mk };
         // 손절 없는 다리는 두지 않음
         try { const r = await placeCond(W.sym, W.side, 'STOP_MARKET', W.stop, qty, L); L.stop = r.px; L.stopId = r.id; }
         catch (e) { note(W.sym + ' ' + botName[W.bot] + ' 손절 주문 실패(' + e.message + ') — 보호 없는 몫이라 바로 정리'); await closeLeg(L, '손절 주문 실패'); L.qty = 0; L.stopped = true; continue; }
         if (W.tp) { try { const r = await placeCond(W.sym, W.side, 'TAKE_PROFIT_MARKET', W.tp, qty, L); L.tp = r.px; L.tpId = r.id; } catch (e) { note(W.sym + ' 목표가 주문 실패: ' + e.message); } }
-        note(botName[W.bot] + ' · ' + W.sym + ' ' + (W.side === 'long' ? '롱' : '숏') + ' 진입 ' + qty + ' @' + px + ' (봇 진입가 ' + W.entry + ', 차이 ' + (slip == null ? '—' : slip.toFixed(1) + 'bp') + ') · 손절 ' + L.stop + (L.tp ? ' · 목표 ' + L.tp : ''));
+        note(botName[W.bot] + ' · ' + W.sym + ' ' + (W.side === 'long' ? '롱' : '숏') + ' 진입 ' + qty + ' @' + px + ' (봇 진입가 ' + W.entry + ', 차이 ' + (slip == null ? '—' : slip.toFixed(1) + 'bp') + ') · 손절 ' + L.stop + (L.tp ? ' · 목표 ' + L.tp : '') + (scale < 1 ? ' · 늦게 따라감: 수량 ' + Math.round(scale * 100) + '% (손절 때 잃는 돈은 봇과 같게)' : ''));
       } catch (e) { note(W.sym + ' 진입 실패: ' + e.message + (e.code ? ' (' + e.code + ')' : '')); }
       continue;
     }
@@ -236,7 +245,7 @@ async function runOnce({ env = {}, fetchImpl = fetch, log = console.log, now = D
   mkdirSync(dirname(SFILE), { recursive: true }); writeFileSync(SFILE, JSON.stringify(st));
   // 앱용 (데모 계좌)
   const posNow = await B.call('GET', '/fapi/v3/positionRisk').catch(() => posArr);
-  const opens = st.fills.filter((f) => f.kind === 'open' && f.slipBps != null);
+  const opens = st.fills.filter((f) => f.kind === 'open' && f.slipBps != null && !f.late); // 늦게 따라 들어간 진입은 체결 품질이 아니라 시간 차이라 평균에서 뺌
   const out = { v: 1, at: new Date(now).toISOString(), base: B.base, equity: r6(eq), wallet: Number(acct.totalWalletBalance || 0), upnl: Number(acct.totalUnrealizedProfit || 0),
     positions: (posNow || []).filter((p) => Number(p.positionAmt)).map((p) => ({ sym: p.symbol, side: Number(p.positionAmt) > 0 ? 'long' : 'short', qty: Math.abs(Number(p.positionAmt)), entry: Number(p.entryPrice), mark: Number(p.markPrice), upnl: Number(p.unRealizedProfit), liq: Number(p.liquidationPrice), stop: (Object.values(st.legs).find((L) => L.sym === p.symbol && L.qty > 0 && !L.stopped) || {}).stop || null, bot: Object.values(st.legs).filter((L) => L.sym === p.symbol && L.qty > 0 && !L.stopped).map((L) => L.bot).join(',') || null,
       legs: Object.values(st.legs).filter((L) => L.sym === p.symbol && L.qty > 0 && !L.stopped).map((L) => ({ bot: L.bot, qty: L.qty, stop: L.stop, tp: L.tp })) })),
